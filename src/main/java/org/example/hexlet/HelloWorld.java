@@ -10,6 +10,19 @@ public class HelloWorld {
         });
         // Описываем, что загрузится по адресу /
         app.get("/", ctx -> ctx.result("Hello World"));
+
+        app.get("/hello", ctx -> {
+            var name = ctx.queryParamAsClass("name", String.class).getOrDefault("Hello, World!");
+            ctx.result(name);
+        });
+
+        app.get("/users/{id}/post/{postId}", ctx -> {
+            var userId = ctx.pathParam("id");
+            var postId = ctx.pathParam("postId");
+            ctx.result("user id = " + userId + "  postId = " + postId);
+        });
+
+//users/{id}/post/{postId}
         app.start(7070); // Стартуем веб-сервер
     }
 }
