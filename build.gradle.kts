@@ -3,11 +3,12 @@ import org.gradle.api.tasks.testing.logging.TestLogEvent
 
         plugins {
             id("java")
+            id("io.freefair.lombok") version "8.4"
             application
         }
 
 application {
-    mainClass.set("org.example.hexlet.HelloWorld")
+    mainClass.set("org.example.hexlet.coursecMain")
 }
 
 group = "org.example"

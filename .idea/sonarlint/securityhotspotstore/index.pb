@@ -9,3 +9,13 @@ _
 /src/main/java/org/example/hexlet/testClass.java,0\1\012da187c16a48a33aabf47ef927acc4880d735c
 C
 settings.gradle.kts,7\4\749edfcc96398253e5b3416184e95c46621da850
+a
+1src/main/java/org/example/hexlet/coursecMain.java,1\f\1f9b2afed355dba0929eb1daf0bbc0a0f0088a8f
+F
+src/main/jte/index.jte,e\e\ee924fe5394b446f66e93be7cfef97f753263ec9
+E
+src/main/jte/.jteroot,2\6\269c5e44af938b6a9c5a0f0159a5635ed7ae3242
+b
+2src/main/java/org/example/hexlet/model/Course.java,e\1\e13c53b0a64ff2c8b6b11feb56a99222c6bab90a
+l
+<src/main/java/org/example/hexlet/dto/courses/CoursePage.java,6\b\6b2284b7599574a43cded4fcd0c2c04ce42aae38
