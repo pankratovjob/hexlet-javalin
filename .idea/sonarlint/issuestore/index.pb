@@ -7,3 +7,5 @@ S
 build.gradle.kts,d\b\dbcff70658daf80b53ce624f6adcaa529df5ed8d
 _
 /src/main/java/org/example/hexlet/testClass.java,0\1\012da187c16a48a33aabf47ef927acc4880d735c
+C
+settings.gradle.kts,7\4\749edfcc96398253e5b3416184e95c46621da850

@@ -1,14 +1,27 @@
 
 K
-java:S3740"/Provide the parametrized type for this generic.(İÆó8ô´Õ“3
+java:S3740"/Provide the parametrized type for this generic.(İÆó8±ÎúŸ”3
 K
-java:S3740"/Provide the parametrized type for this generic.(İÆó8õ´Õ“3
+java:S3740"/Provide the parametrized type for this generic.(İÆó8²ÎúŸ”3
 Q
-java:S3740"/Provide the parametrized type for this generic.(¸ô½Úşÿÿÿÿ8õ´Õ“3
+java:S3740"/Provide the parametrized type for this generic.(¸ô½Úşÿÿÿÿ8²ÎúŸ”3
 Q
-java:S3740"/Provide the parametrized type for this generic.(¸ô½Úşÿÿÿÿ8õ´Õ“3
-i	java:S101"MRename this class name to match the regular expression '^[A-Z][a-zA-Z0-9]*$'.(Åáˆ©8ö´Õ“3
-L	java:S106	"+Replace this use of System.out by a logger.(î·Ÿúøÿÿÿÿ8‹µÕ“3
-L	java:S106"+Replace this use of System.out by a logger.(ÈŠèİÿÿÿÿÿ8µÕ“3
-G	java:S106"+Replace this use of System.out by a logger.(ûÄ³«8µÕ“3
-G	java:S106"+Replace this use of System.out by a logger.(¯³ÏÌ8‘µÕ“3
+java:S3740"/Provide the parametrized type for this generic.(¸ô½Úşÿÿÿÿ8²ÎúŸ”3
+l
+java:S1192+"JDefine a constant instead of duplicating this literal "telephone" 3 times.(—²ğ½úÿÿÿÿ8²ÎúŸ”3
+i	java:S101"MRename this class name to match the regular expression '^[A-Z][a-zA-Z0-9]*$'.(Åáˆ©8³ÎúŸ”3
+X
+java:S1854";Remove this useless assignment to local variable "targetM".(•€¨Š8¿ÎúŸ”3
+L	java:S106	"+Replace this use of System.out by a logger.(î·Ÿúøÿÿÿÿ8ÀÎúŸ”3
+L	java:S106"+Replace this use of System.out by a logger.(ÈŠèİÿÿÿÿÿ8ÂÎúŸ”3
+G	java:S106"+Replace this use of System.out by a logger.(ûÄ³«8ÃÎúŸ”3
+G	java:S106"+Replace this use of System.out by a logger.(¯³ÏÌ8ÃÎúŸ”3
+G	java:S106"+Replace this use of System.out by a logger.(ÊËïò8ÃÎúŸ”3
+I
+java:S1481",Remove this unused "targetM" local variable.(•€¨Š8ÄÎúŸ”3
+G	java:S106"+Replace this use of System.out by a logger.(İ±ì8ÄÎúŸ”3
+L	java:S106""+Replace this use of System.out by a logger.(ÃÁ¯¸şÿÿÿÿ8ÅÎúŸ”3
+L	java:S106>"+Replace this use of System.out by a logger.(”äÙóıÿÿÿÿ8ÆÎúŸ”3
+G	java:S106E"+Replace this use of System.out by a logger.(ÎîÅ8‰Ì€ ”3
+L	java:S106G"+Replace this use of System.out by a logger.(§ã§×ùÿÿÿÿ8ŠÌ€ ”3
+L	java:S106K"+Replace this use of System.out by a logger.(˜•Æªúÿÿÿÿ8ŠÌ€ ”3
